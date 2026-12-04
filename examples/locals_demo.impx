@@ -1,0 +1,13 @@
+-- Distinctive-feature demo: block-scoped local declarations with
+-- shadowing (let ... in), combined with a repeat ... until loop.
+--
+-- The inner 'x' shadows the outer one and is discarded when the
+-- block ends, so the repeat loop below still sees the outer x = 10.
+x = 10;
+let x = 100 in (
+  x = x + 1
+);
+repeat (
+  x = x + 1
+) until x >= 13;
+ans = x

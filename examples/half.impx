@@ -1,0 +1,10 @@
+-- Half: given n, return floor(n / 2).
+-- Implemented by repeated subtraction rather than the built-in '/',
+-- to show an actual computation expressed in the language.
+x = n1;
+h = 0;
+while x >= 2 do (
+  x = x - 2;
+  h = h + 1
+);
+ans = h

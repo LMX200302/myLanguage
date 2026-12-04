@@ -1,0 +1,9 @@
+-- Factorial: given n, return n!
+-- 0! = 1, so the loop simply does not run when n1 = 0.
+k = 1;
+f = 1;
+while k <= n1 do (
+  f = f * k;
+  k = k + 1
+);
+ans = f

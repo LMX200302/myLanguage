@@ -1,0 +1,12 @@
+-- Fibonacci: given n, return F_n, with F_0 = 0, F_1 = 1 and
+-- F_{k+2} = F_{k+1} + F_k.
+a = 0;
+b = 1;
+k = 0;
+while k < n1 do (
+  t = a + b;
+  a = b;
+  b = t;
+  k = k + 1
+);
+ans = a

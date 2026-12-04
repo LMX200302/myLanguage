@@ -1,0 +1,3 @@
+-- Addition: given m and n, return m + n.
+-- Inputs are bound to n1 and n2; the result is read from ans.
+ans = n1 + n2
